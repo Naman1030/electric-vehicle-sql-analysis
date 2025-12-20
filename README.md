@@ -44,3 +44,17 @@ Each row represents a single registered electric vehicle in Washington state at 
 - Dataset is limited to Washington state only.
 - No population or income data is available for per-capita or socioeconomic analysis.
 - Charging infrastructure availability is not included.
+## Core Analysis
+
+### BEV vs PHEV Comparison
+- Battery Electric Vehicles (BEVs) have significantly higher average electric range than Plug-in Hybrid Electric Vehicles (PHEVs).
+- Electric range analysis excludes zero values to avoid distortion from non-reported ranges, especially in PHEVs.
+
+### Adoption Over Time
+- Electric vehicle adoption remains minimal before 2010.
+- A sharp increase in registrations is observed after 2011.
+- BEVs consistently outnumber PHEVs in later years, indicating a shift toward fully electric vehicles.
+
+### Electric Range Trends
+- Average BEV electric range increases over model years, reflecting advancements in battery technology.
+- Temporary dips in average range occur during market expansion years when lower-range models are introduced.
